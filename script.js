@@ -1,6 +1,7 @@
 const CONFIG = {
   // นำ URL จาก Web app deployment ของ Google Apps Script มาใส่ที่บรรทัดนี้
-  SHEET_API_URL: "",
+  // https://script.google.com/macros/s/AKfycbwGFAhusCNXFbWuBy2WllMx179674aMbI4azxqEbWWawdiSdP1CMqU4T7mpKreYJC4t/exec
+  SHEET_API_URL: "https://script.google.com/macros/s/AKfycbwGFAhusCNXFbWuBy2WllMx179674aMbI4azxqEbWWawdiSdP1CMqU4T7mpKreYJC4t/exec",
 };
 
 const ratingCategories = [
