@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#166534" />
+    <meta
+      name="description"
+      content="แบบสำรวจความพึงพอใจของสมาชิกสหกรณ์ออมทรัพย์โรงพยาบาลมหาราชนครราชสีมา จำกัด"
+    />
+    <title>แบบสำรวจความพึงพอใจสมาชิกสหกรณ์ฯ</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="hero">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img">
+            <path d="M32 6 55 16v14c0 14-9 24-23 28C18 54 9 44 9 30V16Z" fill="none" stroke="currentColor" stroke-width="4" />
+            <path d="M20 33c0-9 5-14 12-14s12 5 12 14-5 14-12 14-12-5-12-14Z" fill="currentColor" opacity=".16" />
+            <path d="M21 34h22M32 22v24M23 27l18 14M41 27 23 41" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <p class="eyebrow">สหกรณ์ออมทรัพย์โรงพยาบาลมหาราชนครราชสีมา จำกัด</p>
+          <h1>แบบสำรวจความพึงพอใจของสมาชิก</h1>
+          <p class="subtitle">ข้อมูลของท่านจะถูกใช้เพื่อการพัฒนาและปรับปรุงการให้บริการเท่านั้น ไม่ระบุตัวตน</p>
+        </div>
+      </header>
+
+      <form id="surveyForm" novalidate>
+        <section class="survey-section" aria-labelledby="general-title">
+          <div class="section-heading">
+            <span class="section-number">1</span>
+            <div>
+              <h2 id="general-title">ข้อมูลทั่วไป</h2>
+              <p>โปรดเลือกข้อมูลที่ตรงกับท่านมากที่สุด</p>
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <fieldset class="field-card">
+              <legend>ประเภทสมาชิก <span class="required">*</span></legend>
+              <label class="choice"><input type="radio" name="memberType" value="บุคลากรทางการแพทย์" required /><span>บุคลากรทางการแพทย์</span></label>
+              <label class="choice"><input type="radio" name="memberType" value="เจ้าหน้าที่ทั่วไป" required /><span>เจ้าหน้าที่ทั่วไป</span></label>
+              <label class="choice"><input type="radio" name="memberType" value="สมาชิกกิตติมศักดิ์" required /><span>สมาชิกกิตติมศักดิ์</span></label>
+              <label class="choice"><input type="radio" name="memberType" value="อื่น ๆ" required /><span>อื่น ๆ</span></label>
+            </fieldset>
+
+            <fieldset class="field-card">
+              <legend>ช่วงอายุ <span class="required">*</span></legend>
+              <label class="choice"><input type="radio" name="ageRange" value="ต่ำกว่า 30 ปี" required /><span>ต่ำกว่า 30 ปี</span></label>
+              <label class="choice"><input type="radio" name="ageRange" value="30-39 ปี" required /><span>30-39 ปี</span></label>
+              <label class="choice"><input type="radio" name="ageRange" value="40-49 ปี" required /><span>40-49 ปี</span></label>
+              <label class="choice"><input type="radio" name="ageRange" value="50 ปีขึ้นไป" required /><span>50 ปีขึ้นไป</span></label>
+            </fieldset>
+
+            <fieldset class="field-card">
+              <legend>ระยะเวลาที่เป็นสมาชิก <span class="required">*</span></legend>
+              <label class="choice"><input type="radio" name="memberDuration" value="ต่ำกว่า 1 ปี" required /><span>ต่ำกว่า 1 ปี</span></label>
+              <label class="choice"><input type="radio" name="memberDuration" value="1-5 ปี" required /><span>1-5 ปี</span></label>
+              <label class="choice"><input type="radio" name="memberDuration" value="6-10 ปี" required /><span>6-10 ปี</span></label>
+              <label class="choice"><input type="radio" name="memberDuration" value="มากกว่า 10 ปี" required /><span>มากกว่า 10 ปี</span></label>
+            </fieldset>
+
+            <fieldset class="field-card">
+              <legend>ช่องทางที่ติดต่อสหกรณ์บ่อยที่สุด <span class="required">*</span></legend>
+              <label class="choice"><input type="radio" name="contactChannel" value="จุดบริการ ณ สหกรณ์" required /><span>จุดบริการ ณ สหกรณ์</span></label>
+              <label class="choice"><input type="radio" name="contactChannel" value="แอปพลิเคชัน" required /><span>แอปพลิเคชัน</span></label>
+              <label class="choice"><input type="radio" name="contactChannel" value="เว็บไซต์" required /><span>เว็บไซต์</span></label>
+              <label class="choice"><input type="radio" name="contactChannel" value="โทรศัพท์ / LINE" required /><span>โทรศัพท์ / LINE</span></label>
+            </fieldset>
+          </div>
+        </section>
+
+        <section class="survey-section" aria-labelledby="satisfaction-title">
+          <div class="section-heading">
+            <span class="section-number">2</span>
+            <div>
+              <h2 id="satisfaction-title">ประเมินระดับความพึงพอใจ</h2>
+              <p>1 = น้อยที่สุด ถึง 5 = มากที่สุด</p>
+            </div>
+          </div>
+
+          <div id="ratingSections" class="rating-sections"></div>
+        </section>
+
+        <section class="survey-section" aria-labelledby="feedback-title">
+          <div class="section-heading">
+            <span class="section-number">3</span>
+            <div>
+              <h2 id="feedback-title">ข้อเสนอแนะเพิ่มเติม</h2>
+              <p>ระบุความคิดเห็นหรือสิ่งที่ท่านต้องการให้สหกรณ์ฯ พัฒนา</p>
+            </div>
+          </div>
+          <label class="textarea-label" for="comments">ความคิดเห็นเพิ่มเติม</label>
+          <textarea id="comments" name="comments" maxlength="2000" rows="6" placeholder="กรอกข้อเสนอแนะของท่าน (ไม่บังคับ)"></textarea>
+          <div class="character-count"><span id="commentCount">0</span>/2,000</div>
+        </section>
+
+        <div id="formAlert" class="form-alert" role="alert" aria-live="polite"></div>
+
+        <button id="submitButton" type="submit" class="submit-button">
+          <span class="submit-label">ส่งแบบสำรวจ</span>
+          <span class="spinner" aria-hidden="true"></span>
+        </button>
+        <p class="privacy-note">การส่งแบบสอบถามถือว่าท่านยินยอมให้สหกรณ์ฯ ใช้ข้อมูลเพื่อการวิเคราะห์และพัฒนาบริการ</p>
+      </form>
+
+      <div id="successView" class="success-view" aria-live="polite" hidden>
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h2>ขอบคุณสำหรับความคิดเห็น</h2>
+        <p>คำตอบของท่านมีคุณค่าและจะช่วยให้สหกรณ์ฯ พัฒนาการบริการต่อไป</p>
+        <button id="newResponseButton" type="button" class="secondary-button">ทำแบบสำรวจอีกครั้ง</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
